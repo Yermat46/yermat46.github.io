@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Yermat Company, développeur indépendant de jeux vidéo.">
+<title>Yermat Company - Independent Games</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    background: #101827;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+header {
+    text-align: center;
+    padding: 65px 20px 40px;
+    background: linear-gradient(135deg, #101827, #253449);
+}
+header h1 {
+    color: #e8c77d;
+    font-size: clamp(30px, 6vw, 52px);
+    letter-spacing: 4px;
+    margin: 12px 0;
+}
+.subtitle {
+    color: #b8c5d6;
+    font-size: 18px;
+}
+.tagline {
+    color: #c9a65c;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+main {
+    max-width: 1050px;
+    margin: auto;
+    padding: 35px 20px;
+}
+h2 {
+    text-align: center;
+    color: #e8c77d;
+    margin-bottom: 30px;
+}
+.games {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+.game {
+    padding: 30px 20px;
+    border-radius: 16px;
+    text-align: center;
+    border: 1px solid #ffffff20;
+    transition: transform 0.2s;
+}
+.game:hover {
+    transform: translateY(-4px);
+}
+.mahjong {
+    background: #203d35;
+}
+.yams {
+    background: #44352c;
+}
+.stack {
+    background: #233b59;
+}
+.god {
+    background: #40292e;
+}
+.symbol {
+    font-size: 54px;
+}
+.game h3 {
+    color: #f0d18a;
+    margin: 12px 0;
+}
+.game p {
+    color: #d3dce8;
+}
+.status {
+    display: inline-block;
+    background: #ffffff15;
+    padding: 5px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+footer {
+    text-align: center;
+    padding: 35px 20px;
+    border-top: 1px solid #344155;
+    color: #aab8ca;
+    font-size: 14px;
+}
+a {
+    color: #e8c77d;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="tagline">INDEPENDENT GAME DEVELOPER</div>
+    <h1>YERMAT COMPANY</h1>
+    <p class="subtitle">Des jeux pour tous. La passion de jouer.</p>
+    <p class="subtitle" lang="en">Games for everyone. A passion for gaming.</p>
+</header>
+
+<main>
+    <h2>Nos jeux / Our Games</h2>
+
+    <div class="games">
+
+        <article class="game mahjong">
+            <div class="symbol">🀄</div>
+            <h3>Mahjong Original</h3>
+            <p>200 niveaux de réflexion.<br>
+            Deux modes de jeu.</p>
+            <p lang="en">200 levels. Two game modes.</p>
+        </article>
+
+        <article class="game yams">
+            <div class="symbol">🎲</div>
+            <h3>Yams Four Seasons</h3>
+            <p>Jeu de dés pour 1 à 6 joueurs.</p>
+            <p lang="en">Dice game for 1 to 6 players.</p>
+        </article>
+
+        <article class="game stack">
+            <div class="symbol">🧩</div>
+            <h3>Stack Worlds</h3>
+            <p>Puzzle et adresse.</p>
+            <p lang="en">Puzzle and skill.</p>
+        </article>
+
+        <article class="game god">
+            <div class="symbol">👑</div>
+            <h3>God Save the Idiot</h3>
+            <p>Action, humour et survie.</p>
+            <p lang="en">Action, humour and survival.</p>
+            <span class="status">
+                En développement / In development
+            </span>
+        </article>
+
+    </div>
+</main>
+
+<footer>
+    <p>
+        <a href="https://www.politique-de-confidentialite-yams-four-seasons.com/">
+            Politique de confidentialité / Privacy Policy
+        </a>
+    </p>
+    <p>© 2026 Yermat Company</p>
+    <p>All rights reserved.</p>
+</footer>
+
+</body>
+</html>
